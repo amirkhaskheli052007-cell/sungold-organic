@@ -1,0 +1,7 @@
+streamlit
+pandas
+reportlab
+python-dotenv
+bcrypt
+psycopg2-binary
+requests
